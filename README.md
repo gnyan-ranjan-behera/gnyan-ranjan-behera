@@ -1,6 +1,6 @@
 ### Hi I'm Gnyan Ranjan Behera👋
  - 🔭 I’m currently working as Freelancer
-- 🌱 I’m currently learning Flutter and Spring Boot 
+- 🌱 I’m currently learning Spring Boot and Flutter 
 - 💬 Ask me about Life & Technology
  
  ## ✍️ Languages,Frameworks ❤️
@@ -17,8 +17,8 @@
 
 
 ## Skills
-- 💻 Flutter (Dart, Provider, Getx, Riverpod,http,Dio)
 - ⌨️ Spring Boot (Java,JDBC,Hibernate,JWT,JPA,redis,JUnit,Mockito)
+- 💻 Flutter (Dart, Provider, Getx, Riverpod,http,Dio)
 - 🗃️ SQL(MySQL)
 
 ## Status 
